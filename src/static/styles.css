@@ -88,13 +88,54 @@ section h3 {
 }
 
 .participants-list {
-  margin-left: 20px;
-  padding-left: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
 .participants-list li {
-  margin-bottom: 6px;
+  margin-bottom: 8px;
   color: #37474f;
+}
+
+.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background-color: #eef3f8;
+}
+
+.participant-email {
+  overflow-wrap: anywhere;
+}
+
+.remove-participant-btn {
+  width: 26px;
+  height: 26px;
+  border: none;
+  border-radius: 50%;
+  background-color: #ef5350;
+  color: white;
+  font-weight: 700;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.remove-participant-btn:hover {
+  background-color: #d32f2f;
+  transform: scale(1.06);
+}
+
+.remove-participant-btn:focus-visible {
+  outline: 3px solid rgba(26, 35, 126, 0.35);
+  outline-offset: 2px;
 }
 
 .participants-empty {
